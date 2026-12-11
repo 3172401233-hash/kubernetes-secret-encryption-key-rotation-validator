@@ -1,0 +1,14 @@
+{
+  "name": "k8s-secret-rotation-validator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Validator for Kubernetes Secret envelope-encryption KEK rotation under KMS failover, etcd snapshot restore and stale-replica faults.",
+  "scripts": {
+    "test": "node --test 'test/**/*.test.js'",
+    "validate": "node src/validator.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
